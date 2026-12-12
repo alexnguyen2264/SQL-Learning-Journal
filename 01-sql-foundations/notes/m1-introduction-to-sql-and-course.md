@@ -37,7 +37,7 @@ Write this last, from memory.
     - **Ex:** A "Customer" table includes columns for CustomerID, FirstName, LastName, Email, and DateOfBirth.
 
 - **Rows:** Rows, also called records, represent individual data entries in the table. Each row contains a unique combination of values for the columns.
-    -**Ex:**  A row in the "Customer" table might contain the values: 1, John, Doe, john.doe@example.com, 1980-05-15.
+    - **Ex:**  A row in the "Customer" table might contain the values: 1, John, Doe, john.doe@example.com, 1980-05-15.
 
 - **Primary Key:** A primary key is a column or a set of columns uniquely identifying each row in the table. It ensures that no two rows have the same primary key value.
     - **Ex:** In the "Customer" table, the CustomerID column could be the primary key.
