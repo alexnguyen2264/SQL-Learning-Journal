@@ -34,7 +34,7 @@ Write this last, from memory.
 
 **Key points**
 -
-SQL is how you ask a database questions.
+Hello
 
 **Syntax**
 ```sql
