@@ -2,25 +2,18 @@
 
 **Hours:** ~22 | **Started:** | **Finished:** | **Certificate:** 
 
-## Topics covered (from the course description)
-
-- [ ] Basic T-SQL queries (SELECT, FROM)
-- [ ] Filtering (WHERE) and sorting (ORDER BY)
-- [ ] Intermediate queries
-- [ ] Built-in functions
-- [ ] Schemas, tables, and views
-- [ ] Working in SQL Server Management Studio
-
 ## Modules
 
-Fill in module titles when you open the course. Copy `templates/module-notes.md` into `notes/` for each one.
+Each module has a notes file already split into lessons. Fill in each lesson section as you finish it.
 
-| Module | Title | Notes | Done |
-|---|---|---|---|
-| 1 | | [notes](notes/) | [ ] |
-| 2 | | [notes](notes/) | [ ] |
-| 3 | | [notes](notes/) | [ ] |
-| 4 | | [notes](notes/) | [ ] |
+| Module | Title | Hours | Notes | Done |
+|---|---|---|---|---|
+| 1 | Introduction to SQL and Course Overview | 3 | [notes](notes/m1-introduction-to-sql-and-course.md) | [ ] |
+| 2 | Retrieve Data from a Database with SQL Queries | 7 | [notes](notes/m2-retrieve-data-from-a-database.md) | [ ] |
+| 3 | Data Transformations with Aliases and Filtering | 5 | [notes](notes/m3-data-transformations-with.md) | [ ] |
+| 4 | Data Encapsulation and Exploring AI | 7 | [notes](notes/m4-data-encapsulation-and-exploring.md) | [ ] |
+
+Lab queries go in `queries/`. Each lesson section suggests a file name.
 
 ## Course takeaway
 

@@ -2,24 +2,20 @@
 
 **Hours:** ~15 | **Started:** | **Finished:** | **Certificate:** 
 
-## Topics covered (from the course description)
-
-- [ ] INSERT, UPDATE, DELETE
-- [ ] Transaction control (BEGIN / COMMIT / ROLLBACK)
-- [ ] Isolation levels
-- [ ] Error handling (TRY / CATCH)
-- [ ] ACID principles
+> Coursera's public page doesn't show module or lesson titles for this course, so the sections below follow each module's described topics. Rename them to match the course once you open it.
 
 ## Modules
 
-Fill in module titles when you open the course. Copy `templates/module-notes.md` into `notes/` for each one.
+Each module has a notes file already split into lessons. Fill in each lesson section as you finish it.
 
-| Module | Title | Notes | Done |
-|---|---|---|---|
-| 1 | | [notes](notes/) | [ ] |
-| 2 | | [notes](notes/) | [ ] |
-| 3 | | [notes](notes/) | [ ] |
-| 4 | | [notes](notes/) | [ ] |
+| Module | Title | Hours | Notes | Done |
+|---|---|---|---|---|
+| 1 | Introduction to SQL Server and DML | ? | [notes](notes/m1-introduction-to-sql-server-and.md) | [ ] |
+| 2 | Transaction management | ? | [notes](notes/m2-transaction-management.md) | [ ] |
+| 3 | Concurrency and isolation levels | ? | [notes](notes/m3-concurrency-and-isolation-levels.md) | [ ] |
+| 4 | Advanced transaction techniques and GenAI | ? | [notes](notes/m4-advanced-transaction-techniques.md) | [ ] |
+
+Lab queries go in `queries/`. Each lesson section suggests a file name.
 
 ## Course takeaway
 

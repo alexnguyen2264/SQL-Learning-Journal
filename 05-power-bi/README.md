@@ -2,22 +2,17 @@
 
 **Hours:** ~27 | **Started:** | **Finished:** | **Certificate:** 
 
-## Topics covered (from the course description)
-
-- [ ] Adding visualizations to reports and dashboards
-- [ ] Designing accessible reports
-- [ ] Using visuals for analysis
-
 ## Modules
 
-Fill in module titles when you open the course. Copy `templates/module-notes.md` into `notes/` for each one.
+Each module has a notes file already split into lessons. Fill in each lesson section as you finish it.
 
-| Module | Title | Notes | Done |
-|---|---|---|---|
-| 1 | | [notes](notes/) | [ ] |
-| 2 | | [notes](notes/) | [ ] |
-| 3 | | [notes](notes/) | [ ] |
-| 4 | | [notes](notes/) | [ ] |
+| Module | Title | Hours | Notes | Done |
+|---|---|---|---|---|
+| 1 | Creating Reports | 7 | [notes](notes/m1-creating-reports.md) | [ ] |
+| 2 | Navigation and Accessibility | 5 | [notes](notes/m2-navigation-and-accessibility.md) | [ ] |
+| 3 | Bringing Data to the User | 6 | [notes](notes/m3-bringing-data-to-the-user.md) | [ ] |
+| 4 | Identifying Patterns and Trends | 6 | [notes](notes/m4-identifying-patterns-and-trends.md) | [ ] |
+| 5 | Final project and assessment | 3 | [notes](notes/m5-final-project-and-assessment.md) | [ ] |
 
 ## Course takeaway
 

@@ -2,23 +2,19 @@
 
 **Hours:** ~19 | **Started:** | **Finished:** | **Certificate:** 
 
-## Topics covered (from the course description)
-
-- [ ] Finding and fixing data errors
-- [ ] Cleaning and transforming datasets
-- [ ] Organizing data for analysis
-- [ ] Using Copilot in Excel
+> Coursera's public page lists only some of the lessons in Modules 2 and 4. Add any missing lessons when you open those modules.
 
 ## Modules
 
-Fill in module titles when you open the course. Copy `templates/module-notes.md` into `notes/` for each one.
+Each module has a notes file already split into lessons. Fill in each lesson section as you finish it.
 
-| Module | Title | Notes | Done |
-|---|---|---|---|
-| 1 | | [notes](notes/) | [ ] |
-| 2 | | [notes](notes/) | [ ] |
-| 3 | | [notes](notes/) | [ ] |
-| 4 | | [notes](notes/) | [ ] |
+| Module | Title | Hours | Notes | Done |
+|---|---|---|---|---|
+| 1 | Data preparation and error identification | ~6 | [notes](notes/m1-data-preparation-and-error.md) | [ ] |
+| 2 | Handling missing values and duplicates | 3 | [notes](notes/m2-handling-missing-values-and.md) | [ ] |
+| 3 | Data type conversion and standardization | 3 | [notes](notes/m3-data-type-conversion-and.md) | [ ] |
+| 4 | Text manipulation and column operations | 3 | [notes](notes/m4-text-manipulation-and-column.md) | [ ] |
+| 5 | Prompt development for data analysis workflow | 4 | [notes](notes/m5-prompt-development-for-data.md) | [ ] |
 
 ## Course takeaway
 

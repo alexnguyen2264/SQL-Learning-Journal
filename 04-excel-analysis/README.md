@@ -2,24 +2,17 @@
 
 **Hours:** ~24 | **Started:** | **Finished:** | **Certificate:** 
 
-## Topics covered (from the course description)
-
-- [ ] Excel formulas for analysis
-- [ ] Conditional formatting
-- [ ] PivotCharts
-- [ ] Trend analysis
-- [ ] Writing reports from findings
-
 ## Modules
 
-Fill in module titles when you open the course. Copy `templates/module-notes.md` into `notes/` for each one.
+Each module has a notes file already split into lessons. Fill in each lesson section as you finish it.
 
-| Module | Title | Notes | Done |
-|---|---|---|---|
-| 1 | | [notes](notes/) | [ ] |
-| 2 | | [notes](notes/) | [ ] |
-| 3 | | [notes](notes/) | [ ] |
-| 4 | | [notes](notes/) | [ ] |
+| Module | Title | Hours | Notes | Done |
+|---|---|---|---|---|
+| 1 | Advanced functions for data analysis | 7 | [notes](notes/m1-advanced-functions-for-data.md) | [ ] |
+| 2 | Data organization and external source integration | 4 | [notes](notes/m2-data-organization-and-external.md) | [ ] |
+| 3 | Creating PivotCharts with Copilot in Excel | 4 | [notes](notes/m3-creating-pivotcharts-with.md) | [ ] |
+| 4 | Data visualization for insight communication | 4 | [notes](notes/m4-data-visualization-for-insight.md) | [ ] |
+| 5 | Report creation and presentation | 5 | [notes](notes/m5-report-creation-and-presentation.md) | [ ] |
 
 ## Course takeaway
 
