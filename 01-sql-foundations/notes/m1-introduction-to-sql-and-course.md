@@ -34,7 +34,7 @@ Write this last, from memory.
 
 **Key points**
 - **Columns:** also known as fields, represent the attributes of the data stored in the table. Each column has a specific data type that defines the kind of data it can hold, such as integers, strings, dates, or binary data. 
-Ex: A "Customer" table includes columns for CustomerID, FirstName, LastName, Email, and DateOfBirth.
+    - **Ex:** A "Customer" table includes columns for CustomerID, FirstName, LastName, Email, and DateOfBirth.
 
 
 **Syntax**
