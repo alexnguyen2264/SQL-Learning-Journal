@@ -39,14 +39,14 @@ Write this last, from memory.
 - **Rows:** Rows, also called records, represent individual data entries in the table. Each row contains a unique combination of values for the columns.
     -**Ex:**  A row in the "Customer" table might contain the values: 1, John, Doe, john.doe@example.com, 1980-05-15.
 
--**Primary Key:** A primary key is a column or a set of columns uniquely identifying each row in the table. It ensures that no two rows have the same primary key value.
-    -**Ex:** In the "Customer" table, the CustomerID column could be the primary key.
+- **Primary Key:** A primary key is a column or a set of columns uniquely identifying each row in the table. It ensures that no two rows have the same primary key value.
+    - **Ex:** In the "Customer" table, the CustomerID column could be the primary key.
 
--**Data Types:** Data types define the kind of data that can be stored in each column. Common data types include INT, VARCHAR (NVARCHAR), DATE  (DATETIME), DECIMAL (NUMERIC), and BOOLEAN.
-    -**Ex:** The Email column in the "Customer" table might store variable-length string data using the VARCHAR data type.
-    
--**Contsraints:** Constraints are rules applied to columns to enforce data integrity and consistency. Common constraints include NOT NULL, UNIQUE, CHECK, and FOREIGN KEY.
-    -**Ex:** The Email column might have a UNIQUE constraint to ensure that no two customers have the same email address.
+- **Data Types:** Data types define the kind of data that can be stored in each column. Common data types include INT, VARCHAR (NVARCHAR), DATE  (DATETIME), DECIMAL (NUMERIC), and BOOLEAN.
+    - **Ex:** The Email column in the "Customer" table might store variable-length string data using the VARCHAR data type.
+
+- **Contsraints:** Constraints are rules applied to columns to enforce data integrity and consistency. Common constraints include NOT NULL, UNIQUE, CHECK, and FOREIGN KEY.
+    - **Ex:** The Email column might have a UNIQUE constraint to ensure that no two customers have the same email address.
 
 **Syntax**
 ```sql
