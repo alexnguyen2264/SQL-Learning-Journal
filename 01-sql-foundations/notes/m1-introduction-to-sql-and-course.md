@@ -48,6 +48,17 @@ Write this last, from memory.
 - **Contsraints:** Constraints are rules applied to columns to enforce data integrity and consistency. Common constraints include NOT NULL, UNIQUE, CHECK, and FOREIGN KEY.
     - **Ex:** The Email column might have a UNIQUE constraint to ensure that no two customers have the same email address.
 
+- **Foreign Key:** A foreign key is a column or a set of columns in one table that refers to the primary key in another table. It establishes a link between the two tables.
+    - **Ex:** In an "Invoice" table, the CustomerID column might be a foreign key referencing the CustomerID column in the "Customer" table.
+
+- **One-to-Many Relationship:** A row in one table can be associated with multiple rows in another in a one-to-many relationship.
+    - **Ex:** A customer can place multiple orders, creating a one-to-many relationship between the "Customer" table and the "Invoice" table.
+
+- **Many-to-Many Relationship:** In a many-to-many relationship, multiple rows in one table can be associated with multiple rows in another. These relationships are typically implemented using a junction table.
+    - **Ex:** Students and courses in a school database can have a many-to-many relationship, where students can enroll in multiple classes, and each course can have multiple students.
+
+- **ERDs:** illustrate the tables, their columns, primary keys, foreign keys, and relationships within a database schema.
+
 **Syntax**
 ```sql
 
